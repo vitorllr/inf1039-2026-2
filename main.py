@@ -2,7 +2,7 @@ print("Bicalho e o melhor prof do mundo")
 
 
 def calcula_imc(peso, altura):
-    return peso/altura**2
+    return peso/(altura**2)
 
 altura = int(input("Digite a altura: "))
 
